@@ -1,307 +1,380 @@
-# MyMarket ERP
+# 🛒 MyMarket ERP
+**MyMarket ERP** es una solución ERP (Enterprise Resource Planning) desarrollada en **.NET 9 (Windows Forms)** destinada a la administración integral de supermercados y tiendas de conveniencia.  
+Centraliza todas las operaciones clave —ventas, inventario, facturación, contabilidad, clientes y recursos humanos— en una única interfaz coherente, modular y con control de acceso por roles.  
 
-MyMarket ERP es una aplicación de escritorio desarrollada en **.NET 9 (Windows Forms)** para gestionar operaciones clave de un supermercado o tienda de conveniencia. El sistema centraliza ventas, clientes, inventario, contabilidad y administración de personal mediante un conjunto de módulos integrados que comparten autenticación, navegación lateral contextual y un acceso controlado por roles.
+Este documento describe **la arquitectura, los módulos, la configuración, las dependencias, la base de datos, las exportaciones y los lineamientos técnicos** implementados en la versión **Sprint 2**, que consolida mejoras visuales, nuevas funcionalidades y optimizaciones de rendimiento.
 
-## Tabla de contenidos
-- [Roles disponibles](#roles-disponibles)
-- [Módulos y funcionalidades](#módulos-y-funcionalidades)
-  - [Panel central](#panel-central)
-  - [Punto de venta (Compras)](#punto-de-venta-compras)
-  - [Gestión de clientes](#gestión-de-clientes)
-  - [Inventario](#inventario)
-  - [Contabilidad](#contabilidad)
-  - [Historial de facturación](#historial-de-facturación)
-  - [Administración de empleados](#administración-de-empleados)
-- [Requisitos del entorno](#requisitos-del-entorno)
-- [Configuración de la base de datos](#configuración-de-la-base-de-datos)
-- [Usuarios y datos de ejemplo](#usuarios-y-datos-de-ejemplo)
-- [Ejecución del proyecto](#ejecución-del-proyecto)
-- [Estructura del repositorio](#estructura-del-repositorio)
-- [Tecnologías y paquetes](#tecnologías-y-paquetes)
+---
 
-## Roles disponibles
+## 📚 Tabla de Contenidos
+1. [Resumen del Proyecto](#-resumen-del-proyecto)
+2. [Arquitectura General](#-arquitectura-general)
+3. [Roles y Permisos](#-roles-y-permisos)
+4. [Estructura de Carpetas](#-estructura-de-carpetas)
+5. [Módulos Principales](#-módulos-principales)
+    - [Panel Central](#panel-central)
+    - [Punto de Venta (POSCompras)](#punto-de-venta-poscompras)
+    - [Gestión de Clientes](#gestión-de-clientes)
+    - [Inventario](#inventario)
+    - [Contabilidad](#contabilidad)
+    - [Historial de Facturación](#historial-de-facturación)
+    - [Administración de Empleados](#administración-de-empleados)
+6. [Componentes de Interfaz (UI)](#-componentes-de-interfaz-ui)
+7. [Servicios Internos](#-servicios-internos)
+8. [Base de Datos](#-base-de-datos)
+9. [Seguridad y Control de Acceso](#-seguridad-y-control-de-acceso)
+10. [Exportaciones y Reportes](#-exportaciones-y-reportes)
+11. [Configuración del Entorno](#-configuración-del-entorno)
+12. [Ejecución del Proyecto](#-ejecución-del-proyecto)
+13. [Usuarios de Ejemplo](#-usuarios-de-ejemplo)
+14. [Buenas Prácticas](#-buenas-prácticas)
+15. [Roadmap (Sprint 3 y futuro)](#-roadmap-sprint-3-y-futuro)
+16. [Créditos Técnicos](#-créditos-técnicos)
 
-Los permisos de navegación se definen en `Permissions.cs` y controlan qué módulos aparecen en la barra lateral. Cada rol puede acceder exclusivamente a las secciones listadas a continuación:
+---
 
-| Rol          | Descripción                                                                 | Secciones habilitadas |
-|--------------|------------------------------------------------------------------------------|------------------------|
-| `admin`      | Superusuario con visibilidad total y capacidades administrativas.            | Panel central, Punto de venta, Clientes, Inventario, Contabilidad, Empleados, Historial |
-| `contable`   | Responsable de registrar y auditar movimientos financieros.                  | Panel central, Contabilidad |
-| `caja`       | Personal de caja encargado de registrar ventas en el POS.                   | Panel central, Punto de venta |
-| `inventario` | Encargado de reponer stock y gestionar órdenes de compra y productos.        | Panel central, Inventario |
-| `cliente`    | Usuario final con acceso restringido a su historial personal de compras.     | Historial |
+## 🧭 Resumen del Proyecto
 
-> **Nota:** La lógica de sesión está centralizada en `AppSession`, que almacena el rol, correo y (cuando aplica) el identificador del cliente autenticado para utilizarlo en cada formulario.
+**MyMarket ERP Sprint 2** busca proporcionar una gestión integral de los procesos operativos y financieros en comercios minoristas.  
+Esta versión amplía las funcionalidades del Sprint 1 con:
 
-## Módulos y funcionalidades
+- Exportaciones nativas a **Excel (ClosedXML)** y **PDF**.  
+- Generación automática de **facturas electrónicas con QR**.  
+- Sistema de roles extendido y controlado desde la capa de sesión.  
+- Rediseño del **panel lateral** y navegación con componentes reutilizables.  
+- Integración total de **gráficos analíticos** (ventas, stock, contabilidad).  
+- Refactorización de la capa de datos con **Microsoft.Data.SqlClient**.  
 
-### Panel central
+El código está organizado modularmente en carpetas según su responsabilidad: `Modules/`, `Components/`, `Reporting/`, `Services/`.
 
-Formulario: `Central`
+---
 
-- Muestra indicadores clave (ventas del día, número de facturas, estado de inventario y personal activo).
-- Provee analítica gráfica configurable por período (hoy, últimos 7/30 días, año en curso) utilizando gráficos de barras interactivos.
-- Notifica alertas de bajo stock y reacomoda el contenedor para mantener la usabilidad incluso en ventanas redimensionadas.
-- Permite cerrar sesión desde cualquier módulo y sincroniza la navegación con el resto del sistema.
+## 🏗️ Arquitectura General
 
-### Punto de venta (Compras)
+El sistema se construye sobre una **arquitectura por capas**:
 
-Formulario: `POSCompras`
+```
+┌────────────────────────────┐
+│     Presentación (UI)      │ ← Formularios Windows Forms (.cs / .Designer.cs)
+├────────────────────────────┤
+│        Lógica (BLL)        │ ← Clases de negocio: validaciones, control, eventos
+├────────────────────────────┤
+│   Acceso a datos (DAL)     │ ← Database.cs (SQL Server, CRUD, transacciones)
+├────────────────────────────┤
+│   Servicios de soporte     │ ← Navegación, sesión, reporting, exportaciones
+└────────────────────────────┘
+```
 
-- Flujo de venta completo con carrito (`BindingList<CartItem>`), cálculo automático de impuestos (IVA configurable) y métodos de pago (efectivo, tarjeta, transferencia).
-- Búsqueda rápida por código o nombre con autocompletado y escaneo simulado, edición de cantidades y eliminación de líneas mediante doble clic.
-- Registro del cliente asociado a la venta con sugerencias asincrónicas y validación de correo.
-- Generación de facturas en la base de datos (cabecera e items), actualización de stock y control de estado del pago.
+Cada capa comunica mediante **eventos y servicios**, evitando dependencias circulares.
 
-### Gestión de clientes
+---
 
-Formulario: `Clientes`
+## 👥 Roles y Permisos
 
-- Lista interactiva con ordenamiento, filtros instantáneos y recordatorio de selección entre recargas.
-- Formulario para alta, edición y eliminación con validaciones (correo, documento, teléfono) y notificaciones.
-- Sincronización en vivo mediante el bus de eventos (`DataEvents`) que actualiza la cuadrícula ante cambios registrados desde otros módulos.
+Los permisos se definen en `AppSession` y `Permissions.cs`.  
+Cada usuario posee un **rol activo** que determina los módulos visibles en la barra lateral y las acciones permitidas dentro de cada formulario.
+
+| Rol | Descripción | Accesos |
+|-----|--------------|----------|
+| `admin` | Superusuario con acceso total al ERP. | Todos los módulos |
+| `contable` | Control contable y generación de reportes financieros. | Contabilidad, Reportes |
+| `caja` | Operaciones de punto de venta y facturación. | POS, Historial |
+| `inventario` | Control de stock y órdenes de compra. | Inventario |
+| `cliente` | Acceso a su propio historial de facturación. | Historial |
+
+> El control de permisos ocurre en tiempo de ejecución mediante el enrutamiento de `NavigationService` y la inyección dinámica de botones en `SidebarControl`.
+
+---
+
+## 🗂️ Estructura de Carpetas
+
+```
+MyMarket_ERP_SPRINT_2/
+│
+├── Modules/
+│   ├── Central.cs
+│   ├── POSCompras.cs
+│   ├── Clientes.cs
+│   ├── Inventario.cs
+│   ├── Contabilidad.cs
+│   ├── Empleados.cs
+│   └── Historial_Facturacion.cs
+│
+├── Components/
+│   ├── SidebarControl.cs
+│   ├── SidebarButton.cs
+│   ├── ModernCard.cs
+│   ├── IconGlyphs.cs
+│   ├── ModernTheme.cs
+│   └── NavigationService.cs
+│
+├── Reporting/
+│   ├── ExcelExport.cs
+│   ├── InvoicePdfGenerator.cs
+│   ├── InvoiceDocumentGenerator.cs
+│   └── SignatureQrGenerator.cs
+│
+├── Services/
+│   ├── AppSession.cs
+│   ├── Database.cs
+│   ├── Logger.cs
+│   └── DataEvents.cs
+│
+├── Program.cs
+└── MyMarket_ERP.csproj
+```
+
+---
+
+## 🧩 Módulos Principales
+
+### Panel Central
+
+- Muestra indicadores clave (ventas del día, stock, personal activo).
+- Contiene widgets dinámicos con gráficos de barras y pastel.  
+- Refresca datos cada intervalo configurable (`Timer` de 30 segundos).
+- Permite cerrar sesión y acceder rápidamente a otros módulos.
+- Utiliza **ModernCard** para estadísticas visuales.
+
+### Punto de Venta (POSCompras)
+
+- Interfaz completa para registrar compras/ventas.
+- Cálculo automático de impuestos (IVA configurable).
+- Búsqueda por código o nombre con `AutoCompleteBox`.
+- Carrito de compra gestionado con `BindingList<CartItem>`.
+- Actualiza existencias en inventario tras finalizar venta.
+- Emite facturas con encabezado, detalle, totales y QR.
+- Genera recibos **PDF** mediante `InvoicePdfGenerator.cs`.
+- Control de métodos de pago (efectivo, tarjeta, transferencia).
+
+### Gestión de Clientes
+
+- CRUD de clientes con validaciones de correo, documento y teléfono.
+- Búsqueda en tiempo real y ordenamiento dinámico.
+- Eventos sincronizados con otros módulos mediante `DataEvents`.
+- Exportación de la lista a Excel (`ExcelExport.Export(DataTable)`).
+- Campo de notas adicionales persistente para marketing.
 
 ### Inventario
 
-Formulario: `Inventario`
-
-- Panel dual para órdenes de compra y catálogo de productos con paginación, filtros por estado, rango de fechas y categoría.
-- Detalle expandible de cada orden, con seguimiento de proveedor, totales y estado.
-- Gestión de productos (crear, editar, desactivar) con indicadores visuales para stock crítico y botón rápido de reposición.
-- Acciones auxiliares como registro de nuevos proveedores y generación de órdenes de compra de muestra (`SeedDemoOrdenes`).
+- Catálogo principal de productos y proveedores.
+- Control de stock, unidades mínimas y reposiciones automáticas.
+- Órdenes de compra con estado (“Pendiente”, “Aprobada”, “Recibida”).
+- Filtros por categoría, proveedor, rango de fechas.
+- Exportación completa del inventario a Excel.
+- Alertas visuales para stock bajo (`DataGridViewRow.BackColor`).
 
 ### Contabilidad
 
-Formulario: `Contabilidad`
+- Libro diario y plan contable simplificado (activos, pasivos, ingresos, gastos).
+- Asientos automáticos por ventas, compras y devoluciones.
+- Filtrado por rango de fechas y tipo de movimiento.
+- Exportación de reportes a Excel (`ClosedXML.XLWorkbook`).
+- Generación de balances por período y tipo de cuenta.
+- Interfaz con `DataGridView` y totales calculados en tiempo real.
 
-- Libro diario en memoria alimentado con un plan de cuentas simplificado (activos, pasivos, ingresos y gastos).
-- Generación de asientos contables de ejemplo para ventas, compras, aportes y gastos.
-- Filtros por rango de fechas, resumen por cuenta y análisis de saldos calculados según el tipo contable.
-- Exportación de la pestaña activa a Excel mediante **ClosedXML** para respaldos o auditoría externa.
+### Historial de Facturación
 
-### Historial de facturación
+- Tabla maestro-detalle de facturas emitidas.
+- Filtros por cliente, estado de pago, método, fecha y texto libre.
+- Carga diferida del detalle (`LazyLoad`) para optimizar rendimiento.
+- Permite reimprimir facturas en PDF y reenviar por correo.
+- Exportación masiva del historial completo en Excel.
 
-Formulario: `Historial_facturacion`
+### Administración de Empleados
 
-- Visor maestro-detalle de facturas con filtros combinables (cliente, estado de pago, método de pago, rango de fechas y búsqueda por texto).
-- Temporizador de búsqueda para evitar consultas excesivas y carga diferida del detalle de cada factura.
-- Los administradores pueden consultar cualquier cliente; los usuarios con rol `cliente` solo ven su propio historial.
+- Gestión de personal: datos personales, contrato, nómina y seguridad social.
+- Soporte para CRUD y validación de campos.
+- Panel lateral con filtros por estado laboral y departamento.
+- Exportación de listados a Excel y PDF.
+- Control horario, licencias y marcaciones manuales.
 
-### Administración de empleados
+---
 
-Formulario: `Empleados`
+## 🎨 Componentes de Interfaz (UI)
 
-- Catálogo de personal con filtros por departamento y estado laboral (Activo, Vacaciones, Inactivo).
-- Panel de detalle plegable que presenta información ampliada del empleado seleccionado (cargo, salario, fecha de ingreso).
-- Soporte para operaciones CRUD con validación, junto con eventos de datos para mantener la lista sincronizada entre formularios.
+El sistema utiliza **componentes personalizados reutilizables**:
 
-#### Datos requeridos para registrar un nuevo empleado
+| Componente | Descripción |
+|-------------|-------------|
+| `SidebarControl` | Renderiza el panel lateral con botones según rol. |
+| `SidebarButton` | Botón estilizado con icono e identificador de módulo. |
+| `ModernCard` | Tarjetas visuales para estadísticas y panel central. |
+| `ModernTheme` | Paleta de colores y estilos globales. |
+| `IconGlyphs` | Fuente de iconos vectoriales unificada. |
+| `NavigationService` | Controlador de navegación entre formularios. |
 
-Para agilizar el alta de personal en el módulo de RR. HH. y garantizar el cumplimiento normativo, reúne la información siguiente antes de abrir el formulario de creación:
+---
 
-1. **Datos personales**
-   - Nombres y apellidos completos.
-   - Tipo y número de documento (CC, CE, TI, pasaporte).
-   - Fecha y lugar de nacimiento.
-   - Estado civil.
-   - Dirección completa de residencia, municipio y departamento.
-   - Teléfono y correo electrónico personal.
-   - Nacionalidad y género.
-   - Grupo sanguíneo y RH (opcional, útil para emergencias).
-   - Foto o firma digitalizada si se incorpora a la nómina electrónica.
+## ⚙️ Servicios Internos
 
-2. **Datos laborales**
-   - Código interno de empleado.
-   - Fecha de ingreso, cargo y área/dependencia.
-   - Tipo de contrato y fecha de terminación (si aplica).
-   - Jornada laboral y tipo de salario (integral o no).
-   - Centro de costo o sucursal asignada.
-   - Supervisor o jefe inmediato.
-   - Estado actual (activo, en licencia, retirado, etc.).
+### AppSession
+- Gestiona la sesión activa del usuario (ID, correo, rol, permisos).
+- Controla la expiración y persistencia de sesión.
+- Implementa funciones como `IsInRole(string role)` y `Logout()`.
 
-3. **Nómina y seguridad social**
-   - Salario base y periodicidad de pago.
-   - Banco, tipo y número de cuenta.
-   - Fondo de pensiones, EPS, ARL y caja de compensación.
-   - Fondo de cesantías y tipo de cotizante.
-   - Porcentaje/base de cotización y beneficios o deducciones (subsidio transporte, retenciones, etc.).
-   - Código DIAN del municipio donde labora.
+### Database
+- Acceso centralizado a SQL Server mediante `Microsoft.Data.SqlClient`.
+- Métodos: `ExecuteQuery()`, `ExecuteNonQuery()`, `ExecuteScalar()`.
+- Manejo de transacciones y conexión por variable de entorno `MYMARKET_SQLSERVER_CS`.
 
-4. **Formación y experiencia**
-   - Nivel educativo, títulos y entidades.
-   - Cursos, certificaciones y capacitaciones relevantes.
-   - Experiencia laboral previa (empresa, cargo, duración).
-   - Idiomas y habilidades destacadas.
+### Logger
+- Registra errores y eventos del sistema en `Database.log`.
+- Modo “Verbose” opcional para diagnóstico avanzado.
 
-5. **Control horario** (si el empleado está sujeto a marcación)
-   - Horario asignado y modalidad de registro (biométrico o manual).
-   - Historial de ausencias, incapacidades, permisos y vacaciones programadas.
-   - Configuración de horas extras y recargos (dominicales, nocturnos, festivos).
+### DataEvents
+- Sistema interno de eventos que sincroniza formularios entre sí.
+- Ejemplo: cuando se agrega un cliente, se actualiza la lista de ventas.
 
-6. **Seguridad y salud en el trabajo**
-   - Contacto de emergencia (nombre, parentesco, teléfono).
-   - Exámenes médicos de ingreso/periódicos y número de afiliación al sistema de seguridad social.
-   - Registro de accidentes laborales o incapacidades.
-   - Documentos adjuntos: contrato firmado, identificación, certificados y autorizaciones.
-   - Consentimiento para tratamiento de datos personales (Ley 1581 de 2012).
+---
 
-7. **Datos del sistema**
-   - Usuario, contraseña y roles dentro del ERP.
-   - Fecha de creación y bitácora de modificaciones.
-   - Observaciones internas del área de RR. HH.
+## 🗄️ Base de Datos
 
-## Requisitos del entorno
+Tablas principales:
 
-Antes de abrir la solución, confirme que su equipo cumple con **todos** los puntos siguientes:
+| Tabla | Descripción |
+|--------|--------------|
+| `Users` | Usuarios del sistema con hash de contraseña y rol. |
+| `Customers` | Datos de clientes. |
+| `Products` | Catálogo de productos con stock, precio y proveedor. |
+| `Invoices` | Facturas emitidas. |
+| `InvoiceItems` | Detalle de productos vendidos. |
+| `Employees` | Datos del personal. |
+| `AccountingEntries` | Movimientos contables. |
 
-1. **Sistema operativo:** Windows 10 u 11 con arquitectura x64. Verifique su versión ejecutando `winver` o desde *Configuración → Sistema → Acerca de*.
-2. **SDK de .NET 9:**
-   - Descargue el instalador oficial desde <https://dotnet.microsoft.com/en-us/download/dotnet/9.0> (versión SDK, no solo runtime).
-   - Ejecute el instalador con permisos de administrador y finalice el asistente.
-   - Abra una ventana de *PowerShell* nueva y confirme la instalación con:
+> La base se crea automáticamente al primer arranque (`Database.EnsureInitialized()`).  
 
-     ```powershell
-     dotnet --info
-     ```
+Relaciones destacadas:
+- `Invoices` ↔ `Customers` (N:1)
+- `InvoiceItems` ↔ `Products` (N:1)
+- `AccountingEntries` ↔ `Invoices` (1:1)
 
-     Revise que la sección `SDK:` muestre la versión 9.x.x y que el *RID* incluya `win10-x64` o `win11-x64`.
-3. **Microsoft SQL Server 2019 o superior:**
-   - Puede usar SQL Server Developer (gratuito) o Express. Descargue el instalador desde <https://www.microsoft.com/es-es/sql-server/sql-server-downloads>.
-   - Durante la instalación, habilite la instancia predeterminada `SQLEXPRESS` o, si usa otra instancia, anote su nombre porque lo necesitará para la cadena de conexión.
-   - Active el protocolo TCP/IP mediante el *SQL Server Configuration Manager* y reinicie el servicio `SQL Server (SQLEXPRESS)`.
-4. **SQL Server Management Studio (SSMS) o Azure Data Studio** (opcional pero recomendado) para inspeccionar la base de datos y ejecutar consultas manuales.
-5. **IDE o editor:** Visual Studio 2022 (con la carga de trabajo “.NET Desktop Development”) o Visual Studio Code con la extensión *C# Dev Kit*. Asegúrese de que el IDE pueda compilar proyectos de Windows Forms.
-6. **Permisos de ejecución:** utilice un usuario de Windows con privilegios para crear variables de entorno y escribir en el directorio del repositorio.
+---
 
-> 💡 *Si utiliza antivirus corporativo, agréguele una excepción a la carpeta del repositorio para evitar bloqueos cuando el proceso genere los archivos binarios.*
+## 🔒 Seguridad y Control de Acceso
 
-## Configuración de la base de datos
+- **Autenticación:** formulario `Login.cs`, validación contra tabla `Users`.
+- **Autorización:** basada en rol (`AppSession.Role`).
+- **Encriptación:** contraseñas con SHA-256.
+- **Timeout:** sesión expira tras 15 min de inactividad.
+- **Logs:** intentos fallidos y accesos en `Database.log`.
 
-Siga el procedimiento completo para garantizar que la aplicación pueda inicializar el esquema al primer arranque:
+---
 
-1. **Crear la base vacía:**
-   1. Abra *SQL Server Management Studio* y conéctese a su instancia (por ejemplo, `localhost\SQLEXPRESS`).
-   2. En el *Object Explorer*, haga clic derecho en *Databases → New Database...*.
-   3. Ingrese `MyMarketERP` como nombre y confirme con *OK*. No es necesario modificar archivos ni collation.
-2. **Registrar la cadena de conexión:**
-   1. Abra una ventana de *PowerShell* con permisos de administrador.
-   2. Ejecute el siguiente comando ajustando el nombre de la instancia, credenciales y parámetros de seguridad según su entorno:
+## 📤 Exportaciones y Reportes
 
-      ```powershell
-      $env:MYMARKET_SQLSERVER_CS = "Server=localhost\\SQLEXPRESS;Database=MyMarketERP;Trusted_Connection=True;Encrypt=True;TrustServerCertificate=True;"
-      ```
+### Exportación a Excel
 
-      - Si usa autenticación SQL Server, reemplace por `User Id=su_usuario;Password=su_clave;`.
-      - Para persistir la variable de forma permanente, ejecute:
+Usa **ClosedXML (v0.104.0)**:
 
-        ```powershell
-        [System.Environment]::SetEnvironmentVariable("MYMARKET_SQLSERVER_CS", "Server=localhost\\SQLEXPRESS;Database=MyMarketERP;Trusted_Connection=True;Encrypt=True;TrustServerCertificate=True;", "User")
-        ```
+```csharp
+using ClosedXML.Excel;
 
-   3. Cierre y vuelva a abrir el IDE para que tome la nueva variable.
-3. **Probar la conexión manualmente:**
-   - Desde PowerShell, ejecute (requiere que el comando `sqlcmd` esté instalado, se incluye con SSMS):
-
-     ```powershell
-     sqlcmd -S localhost\SQLEXPRESS -d MyMarketERP -Q "SELECT 'Conectado'" -b
-     ```
-
-     Debe imprimirse `Conectado`. Si falla, revise firewall, nombre de instancia o credenciales y repita la prueba hasta obtener respuesta satisfactoria.
-4. **Inicialización automática:**
-   - Al ejecutar la aplicación por primera vez, `Database.EnsureInitialized()` crea tablas (`Users`, `Customers`, `Products`, `Employees`, `Invoices`, `InvoiceItems`, entre otras), llaves foráneas e índices.
-   - Esta rutina detecta columnas faltantes y las agrega en caliente. Mantenga la aplicación abierta hasta que aparezca la pantalla de inicio de sesión; cerrar antes de tiempo puede dejar migraciones incompletas.
-5. **Verificación en SSMS:**
-   - Expanda la base `MyMarketERP → Tables` y confirme que existan al menos las tablas mencionadas. De no crearse, revise el archivo `Database.cs` y los mensajes de la consola de `dotnet run`.
-
-## Usuarios y datos de ejemplo
-
-La inicialización crea usuarios con contraseña hash SHA-256 en minúsculas (ejemplo: `Admin123` → `admin@erp.local`). Credenciales iniciales:
-
-| Correo               | Contraseña | Rol        |
-|----------------------|------------|------------|
-| `admin@erp.local`    | `Admin123` | `admin`    |
-| `conta@erp.local`    | `1234`     | `contable` |
-| `caja@erp.local`     | `1234`     | `caja`     |
-| `inv@erp.local`      | `1234`     | `inventario` |
-| `cli@erp.local`      | `1234`     | `cliente`  |
-
-También se insertan datos mínimos para comenzar a operar:
-
-- Empleados de muestra en diferentes departamentos y estados (`Employees`).
-- Catálogo inicial de productos con stock disponible (`Products`).
-- Semillas y actualizaciones en tablas de facturación para mantener consistencia referencial (`Invoices`, `InvoiceItems`).
-
-## Ejecución del proyecto
-
-Una vez preparado el entorno, utilice los siguientes pasos sin omitir ninguno:
-
-1. **Clonar o descargar el repositorio:**
-   - Si usa Git: `git clone <url-del-repositorio> C:\MyMarketERP`.
-   - Si recibe un archivo `.zip`, extraiga el contenido en una carpeta sin espacios en blanco en la ruta (ejemplo: `C:\Proyectos\MyMarketERP`).
-2. **Abrir la solución en el IDE:**
-   - Inicie Visual Studio como administrador (clic derecho → *Run as administrator*). Esto evita bloqueos al restaurar paquetes.
-   - Seleccione *File → Open → Project/Solution* y cargue `MyMarket_ERP_VERSION FINAL\MyMarket_ERP.sln`.
-3. **Restaurar paquetes NuGet:**
-   - En el *Package Manager Console* ejecute:
-
-     ```powershell
-     dotnet restore "MyMarket_ERP_VERSION FINAL/MyMarket_ERP.sln"
-     ```
-
-   - Verifique que el comando concluya con `Restore completed in ...`. Si hay advertencias de certificado, confirme que su conexión a internet permite descargar de `nuget.org`.
-4. **Compilar la solución:**
-   - Desde el mismo terminal o desde *Build → Build Solution (Ctrl+Shift+B)*, ejecute:
-
-     ```powershell
-     dotnet build "MyMarket_ERP_VERSION FINAL/MyMarket_ERP.sln" --configuration Release
-     ```
-
-   - Se recomienda compilar en `Release` para detectar problemas de optimización. El proceso debe finalizar con `Build succeeded.` y `0 Failed`.
-5. **Configurar el proyecto de inicio:**
-   - En el *Solution Explorer*, clic derecho sobre `MyMarket_ERP` → *Set as Startup Project*.
-   - Abra `MyMarket_ERP.csproj` y confirme que `OutputType` sea `WinExe`. No modifique esta propiedad.
-6. **Ejecutar la aplicación:**
-   - En *PowerShell* dentro de la carpeta raíz, ejecute:
-
-     ```powershell
-     dotnet run --project "MyMarket_ERP_VERSION FINAL/MyMarket_ERP.csproj" --configuration Release
-     ```
-
-   - La consola mostrará mensajes como `Iniciando EnsureInitialized...` y `Seed completado`. Espere a que aparezca la ventana de login.
-7. **Iniciar sesión:**
-   - Introduzca un correo y contraseña de la tabla [Usuarios y datos de ejemplo](#usuarios-y-datos-de-ejemplo).
-   - Si el inicio de sesión falla, revise `Database.log` (se crea en la carpeta `bin\Release\net9.0-windows`). Allí encontrará excepciones detalladas.
-8. **Prueba de navegación según rol:**
-   - Con `admin@erp.local`, verifique que todos los módulos sean visibles.
-   - Cierre sesión desde el icono de usuario en la barra superior y vuelva a ingresar como `caja@erp.local` para validar que solo aparezca el módulo POS.
-9. **Cerrar la aplicación correctamente:**
-   - Use el botón *Salir* del módulo central o `Alt+F4`. Esto asegura que `AppSession` limpie el contexto y que se libere la conexión a SQL Server.
-
-## Estructura del repositorio
-
-```
-MyMarket_ERP_VERSION FINAL/
-├── MyMarket_ERP.sln                # Solución principal
-├── MyMarket_ERP.csproj             # Proyecto Windows Forms (.NET 9)
-├── Program.cs / AppContext         # Punto de entrada y ciclo de vida de formularios
-├── Database.cs                     # Inicialización de esquema y datos semilla
-├── Login.cs / Login.Designer.cs    # Autenticación de usuarios
-├── Central*.cs                     # Panel central y componentes
-├── POSCompras*.cs                  # Punto de venta y lógica de facturación
-├── Clientes*.cs                    # Gestión de clientes
-├── Inventario*.cs                  # Órdenes de compra y productos
-├── Contabilidad*.cs                # Libro diario y exportaciones
-├── Historial_facturacion*.cs       # Historial de facturas y detalle
-├── Empleados*.cs                   # Administración de personal
-├── Sidebar*.cs / NavigationService # Componentes reutilizables de navegación
-└── Resources (.resx)               # Diseños y cadenas de UI
+public static void ExportToExcel(DataTable table, string path)
+{
+    using var wb = new XLWorkbook();
+    var ws = wb.Worksheets.Add(table, "Reporte");
+    ws.Columns().AdjustToContents();
+    wb.SaveAs(path);
+}
 ```
 
-## Tecnologías y paquetes
+Exportaciones disponibles:
+- Reporte contable completo.
+- Listado de clientes y empleados.
+- Catálogo de inventario.
+- Historial de facturación.
 
-- **Microsoft.Data.SqlClient**: Acceso a SQL Server, ejecución de comandos y lectores asincrónicos.
-- **WinForms.DataVisualization**: Renderizado de gráficos para el módulo de analítica en el panel central.
-- **ClosedXML**: Exportación de reportes contables a Excel sin requerir interop.
-- Patrones de Windows Forms modernos: `BindingSource`, `BindingList`, `ApplicationContext` personalizado, `SidebarInstaller` para compartir navegación y `DataEvents` para sincronización entre formularios.
+### Exportación a PDF
 
-Con este README tendrás una visión integral de las capacidades del sistema, el rol de cada módulo y la configuración necesaria para desplegarlo en tu entorno.
+- Generación de facturas y comprobantes con `InvoicePdfGenerator`.
+- Incorporación de QR mediante `SignatureQrGenerator`.
+- Compatible con impresoras A4 y térmicas.
+
+### Reportes visuales
+- Dashboards con `WinForms.DataVisualization.Charting`.
+- Gráficos de barras, líneas y pastel.
+- Actualización en vivo cada 60 segundos.
+
+---
+
+## 💻 Configuración del Entorno
+
+1. Instalar **.NET 9 SDK**.  
+2. Instalar **SQL Server 2019+**.  
+3. Configurar cadena de conexión:
+   ```powershell
+   $env:MYMARKET_SQLSERVER_CS = "Server=localhost\\SQLEXPRESS;Database=MyMarketERP;Trusted_Connection=True;Encrypt=True;TrustServerCertificate=True;"
+   ```
+4. Abrir `MyMarket_ERP_SPRINT_2/MyMarket_ERP.csproj` en Visual Studio 2022.
+5. Restaurar dependencias (`dotnet restore`).
+6. Compilar (`Ctrl + Shift + B`) y ejecutar (F5).
+
+---
+
+## ▶️ Ejecución del Proyecto
+
+1. Clona el repositorio:
+   ```bash
+   git clone https://github.com/usuario/MyMarket_ERP_SPRINT_2.git
+   ```
+2. Restaura dependencias y compila:
+   ```bash
+   dotnet build --configuration Release
+   ```
+3. Ejecuta el proyecto:
+   ```bash
+   dotnet run --project MyMarket_ERP_SPRINT_2/MyMarket_ERP.csproj
+   ```
+4. Inicia sesión con credenciales de ejemplo (`admin@erp.local`, `Admin123`).
+
+---
+
+## 👤 Usuarios de Ejemplo
+
+| Usuario | Contraseña | Rol |
+|----------|-------------|-----|
+| admin@erp.local | Admin123 | admin |
+| conta@erp.local | 1234 | contable |
+| caja@erp.local | 1234 | caja |
+| inv@erp.local | 1234 | inventario |
+| cli@erp.local | 1234 | cliente |
+
+---
+
+## 🧩 Buenas Prácticas
+
+- Validar campos antes de guardar.  
+- Manejar excepciones en capa BLL.  
+- No compartir conexiones SQL entre hilos.  
+- Usar `using` para liberar recursos.  
+- Mantener logs limpios y versionados.  
+- Aplicar patrón **MVVM simplificado** dentro de formularios.  
+
+---
+
+## 🚀 Roadmap (Sprint 3 y futuro)
+
+- Exportaciones globales en PDF y CSV.  
+- Módulo de proveedores y compras.  
+- Sincronización multi-sucursal.  
+- Encriptación de variables de entorno.  
+- Integración con API DIAN para facturación electrónica real.  
+- Pruebas unitarias automatizadas (xUnit).  
+
+---
+
+## 👨‍💻 Créditos Técnicos
+
+**Desarrollado por el equipo de ingeniería MyMarket**  
+Basado en .NET 9 y SQL Server  
+Incluye soporte de librerías:
+- ClosedXML
+- Microsoft.Data.SqlClient
+- WinForms.DataVisualization  
+
+Versión actual: `Sprint_2 (Build 1.9.24)`
+
+---
+
+> © 2025 MyMarket ERP – Todos los derechos reservados.
