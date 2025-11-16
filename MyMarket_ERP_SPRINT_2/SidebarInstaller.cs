@@ -112,6 +112,8 @@ namespace MyMarket_ERP
             content.ResumeLayout(true);
             content.PerformLayout();
 
+            HelpComponentInstaller.Inject(content);
+
             // Refrescar después de un pequeño delay para asegurar que todo está listo
             host.Shown += (s, e) =>
             {
