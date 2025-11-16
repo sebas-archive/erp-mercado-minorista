@@ -31,6 +31,8 @@ namespace MyMarket_ERP
         private Chart salesChart;
 
         private Panel stockAlertsContainer;
+        private Panel helpWidgetHost;
+        private HelpSupportWidget helpWidget;
 
         protected override void Dispose(bool disposing)
         {
@@ -59,6 +61,24 @@ namespace MyMarket_ERP
                 BackColor = Color.Transparent,
                 Padding = new Padding(0)
             };
+
+            helpWidgetHost = new Panel
+            {
+                Size = new Size(360, 260),
+                Anchor = AnchorStyles.Bottom | AnchorStyles.Right,
+                BackColor = Color.Transparent,
+                Padding = new Padding(0),
+                Margin = new Padding(0)
+            };
+            helpWidget = new HelpSupportWidget
+            {
+                Dock = DockStyle.Fill
+            };
+            helpWidgetHost.Controls.Add(helpWidget);
+            helpWidgetHost.Location = new Point(
+                ClientSize.Width - helpWidgetHost.Width - 32,
+                ClientSize.Height - helpWidgetHost.Height - 32
+            );
 
             layoutRoot = new TableLayoutPanel
             {
@@ -367,6 +387,8 @@ namespace MyMarket_ERP
             contentHost.Controls.Add(layoutRoot);
 
             Controls.Add(contentHost);
+            Controls.Add(helpWidgetHost);
+            helpWidgetHost.BringToFront();
         }
 
         private static void DrawCard(Graphics g, Rectangle bounds)
