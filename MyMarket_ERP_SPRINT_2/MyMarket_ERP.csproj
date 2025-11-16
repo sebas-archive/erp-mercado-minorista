@@ -11,4 +11,9 @@
     <PackageReference Include="WinForms.DataVisualization" Version="1.10.0" />
     <PackageReference Include="ClosedXML" Version="0.102.4" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="assets\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
 </Project>
