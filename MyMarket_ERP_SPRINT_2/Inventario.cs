@@ -2,6 +2,8 @@ using Microsoft.Data.SqlClient;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
+using System.Drawing;
+using System.Globalization;
 using System.Linq;
 using System.Windows.Forms;
 
@@ -1086,13 +1088,16 @@ namespace MyMarket_ERP
         }
     }
 
+
     internal class NuevaCompraDialog : Form
     {
         private TextBox txtProveedor;
         private DateTimePicker dtFecha;
         private ComboBox cmbEstado;
-        private Button btnAgregarItem, btnOk, btnCancel;
+        private Button btnAgregarItem, btnRemoveItem, btnOk, btnCancel;
         private ListView list;
+        private readonly List<PurchaseItem> _items = new();
+        private readonly List<Product> _availableProducts = new();
         public PurchaseOrder? Result { get; private set; }
 
         public NuevaCompraDialog()
@@ -1112,47 +1117,137 @@ namespace MyMarket_ERP
             cmbEstado.Items.AddRange(new object[] { "Cotizado", "Pendiente", "Aprobado", "Recibido" });
             cmbEstado.SelectedIndex = 0;
 
-            list = new ListView { Left = 16, Top = 84, Width = 494, Height = 260, View = View.Details, FullRowSelect = true, GridLines = true };
-            list.Columns.Add("Producto", 220);
+            list = new ListView
+            {
+                Left = 16,
+                Top = 84,
+                Width = 494,
+                Height = 260,
+                View = View.Details,
+                FullRowSelect = true,
+                GridLines = true,
+                HideSelection = false,
+                MultiSelect = false,
+                UseCompatibleStateImageBehavior = false
+            };
+            list.Columns.Add("Código", 90);
+            list.Columns.Add("Producto", 200);
             list.Columns.Add("Precio", 80);
             list.Columns.Add("Cant.", 60);
             list.Columns.Add("Subtotal", 100);
+            list.KeyDown += ListOnKeyDown;
+            list.DoubleClick += (_, __) => RemoveSelectedItem();
+            list.SelectedIndexChanged += (_, __) => UpdateButtonsState();
 
-            btnAgregarItem = new Button { Text = "Agregar producto", Left = 16, Top = 352, Width = 150 };
+            btnAgregarItem = new Button { Text = "Agregar del inventario", Left = 16, Top = 352, Width = 170 };
             btnAgregarItem.Click += (_, __) => AddItem();
 
-            btnOk = new Button { Text = "Registrar cotización", Left = 300, Top = 352, Width = 124, DialogResult = DialogResult.OK };
+            btnRemoveItem = new Button { Text = "Quitar seleccionado", Left = 196, Top = 352, Width = 150 };
+            btnRemoveItem.Click += (_, __) => RemoveSelectedItem();
+
+            btnOk = new Button { Text = "Registrar cotización", Left = 356, Top = 352, Width = 154, DialogResult = DialogResult.OK };
             btnCancel = new Button { Text = "Cancelar", Left = 440, Top = 352, Width = 80, DialogResult = DialogResult.Cancel };
             AcceptButton = btnOk; CancelButton = btnCancel;
 
-            Controls.AddRange(new Control[] { lblProv, txtProveedor, lblF, dtFecha, lblE, cmbEstado, list, btnAgregarItem, btnOk, btnCancel });
+            Controls.AddRange(new Control[] { lblProv, txtProveedor, lblF, dtFecha, lblE, cmbEstado, list, btnAgregarItem, btnRemoveItem, btnOk, btnCancel });
+
+            LoadAvailableProducts();
+            UpdateButtonsState();
         }
 
         private void AddItem()
         {
-            using var di = new Form
+            if (_availableProducts.Count == 0)
             {
-                Text = "Producto",
-                StartPosition = FormStartPosition.CenterParent,
-                ClientSize = new System.Drawing.Size(320, 160),
-                FormBorderStyle = FormBorderStyle.FixedDialog
-            };
-            var lblN = new Label { Text = "Nombre:", Left = 16, Top = 20, AutoSize = true };
-            var txtN = new TextBox { Left = 90, Top = 16, Width = 200 };
-            var lblP = new Label { Text = "Precio:", Left = 16, Top = 52, AutoSize = true };
-            var numP = new NumericUpDown { Left = 90, Top = 48, Width = 100, DecimalPlaces = 2, Minimum = 0, Maximum = 1000000 };
-            var lblQ = new Label { Text = "Cant.:", Left = 16, Top = 84, AutoSize = true };
-            var numQ = new NumericUpDown { Left = 90, Top = 80, Width = 100, Minimum = 1, Maximum = 999 };
-            var ok = new Button { Text = "OK", Left = 210, Top = 110, Width = 80, DialogResult = DialogResult.OK };
-            di.Controls.AddRange(new Control[] { lblN, txtN, lblP, numP, lblQ, numQ, ok });
-            di.AcceptButton = ok;
+                MessageBox.Show("No hay productos activos disponibles en el inventario.", "Compras", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
 
-            if (di.ShowDialog(this) == DialogResult.OK)
+            using var di = new AddPurchaseItemDialog(_availableProducts);
+            if (di.ShowDialog(this) == DialogResult.OK && di.Result != null)
             {
-                decimal subtotal = numP.Value * numQ.Value;
-                var li = new ListViewItem(new[] { txtN.Text, numP.Value.ToString("C2"), numQ.Value.ToString(), subtotal.ToString("C2") });
+                _items.Add(di.Result);
+                RefreshItemsList();
+            }
+        }
+
+        private void RefreshItemsList()
+        {
+            list.BeginUpdate();
+            list.Items.Clear();
+            foreach (var item in _items)
+            {
+                var li = new ListViewItem(new[]
+                {
+                    string.IsNullOrWhiteSpace(item.ProductCode) ? "-" : item.ProductCode,
+                    item.Name,
+                    item.UnitPrice.ToString("C2"),
+                    item.Qty.ToString(CultureInfo.CurrentCulture),
+                    (item.UnitPrice * item.Qty).ToString("C2")
+                })
+                {
+                    Tag = item
+                };
                 list.Items.Add(li);
             }
+            list.EndUpdate();
+            UpdateButtonsState();
+        }
+
+        private void RemoveSelectedItem()
+        {
+            if (list.SelectedItems.Count == 0)
+                return;
+
+            if (list.SelectedItems[0].Tag is PurchaseItem item)
+            {
+                _items.Remove(item);
+                RefreshItemsList();
+            }
+        }
+
+        private void ListOnKeyDown(object? sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Delete)
+            {
+                RemoveSelectedItem();
+                e.Handled = true;
+            }
+        }
+
+        private void LoadAvailableProducts()
+        {
+            _availableProducts.Clear();
+            try
+            {
+                using var cn = Database.OpenConnection();
+                using var cmd = new SqlCommand("SELECT Id, Code, Name, Price, Stock, IsActive FROM dbo.Products WHERE IsActive = 1 ORDER BY Name;", cn);
+                using var rd = cmd.ExecuteReader();
+                while (rd.Read())
+                {
+                    _availableProducts.Add(new Product
+                    {
+                        Id = rd.GetInt32(0),
+                        Code = rd.GetString(1),
+                        Name = rd.GetString(2),
+                        Price = rd.GetDecimal(3),
+                        Stock = rd.GetInt32(4),
+                        IsActive = rd.GetBoolean(5)
+                    });
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("No se pudieron cargar los productos del inventario.\n" + ex.Message, "Compras", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            }
+        }
+
+        private void UpdateButtonsState()
+        {
+            if (btnOk != null)
+                btnOk.Enabled = _items.Count > 0;
+            if (btnRemoveItem != null)
+                btnRemoveItem.Enabled = list.SelectedItems.Count > 0;
         }
 
         protected override void OnFormClosing(FormClosingEventArgs e)
@@ -1165,7 +1260,7 @@ namespace MyMarket_ERP
                     MessageBox.Show("Indica el proveedor.");
                     e.Cancel = true; return;
                 }
-                if (list.Items.Count == 0)
+                if (_items.Count == 0)
                 {
                     MessageBox.Show("Agrega al menos un producto.");
                     e.Cancel = true; return;
@@ -1179,20 +1274,144 @@ namespace MyMarket_ERP
                     CreatedAt = dtFecha.Value.Date,
                     Status = cmbEstado.SelectedItem?.ToString() ?? "Cotizado"
                 };
-                foreach (ListViewItem li in list.Items)
+                foreach (var item in _items)
                 {
-                    po.Items.Add(new PurchaseItem
-                    {
-                        Name = li.SubItems[0].Text,
-                        UnitPrice = decimal.Parse(li.SubItems[1].Text, System.Globalization.NumberStyles.Currency),
-                        Qty = int.Parse(li.SubItems[2].Text)
-                    });
+                    po.Items.Add(item);
                 }
                 Result = po;
             }
         }
     }
 
+    internal class AddPurchaseItemDialog : Form
+    {
+        private readonly List<Product> _products;
+        private readonly ComboBox cmbProducto;
+        private readonly NumericUpDown numPrecio;
+        private readonly NumericUpDown numCantidad;
+        private readonly Label lblDetalle;
+        public PurchaseItem? Result { get; private set; }
+
+        public AddPurchaseItemDialog(List<Product> products)
+        {
+            _products = products ?? new List<Product>();
+            Text = "Agregar producto";
+            StartPosition = FormStartPosition.CenterParent;
+            ClientSize = new System.Drawing.Size(420, 220);
+            FormBorderStyle = FormBorderStyle.FixedDialog;
+            MaximizeBox = false;
+            MinimizeBox = false;
+
+            var lblProducto = new Label { Text = "Producto", Left = 20, Top = 20, AutoSize = true };
+            cmbProducto = new ComboBox
+            {
+                Left = 20,
+                Top = 44,
+                Width = 360,
+                DropDownStyle = ComboBoxStyle.DropDown,
+                AutoCompleteMode = AutoCompleteMode.SuggestAppend,
+                AutoCompleteSource = AutoCompleteSource.ListItems,
+                FormattingEnabled = true
+            };
+            cmbProducto.Format += (_, e) =>
+            {
+                if (e.ListItem is Product p)
+                    e.Value = string.Format(CultureInfo.CurrentCulture, "{0} - {1}", p.Code, p.Name);
+            };
+            cmbProducto.SelectedIndexChanged += (_, __) => UpdateSelectedProduct();
+            cmbProducto.DataSource = new BindingList<Product>(_products);
+
+            lblDetalle = new Label { Left = 20, Top = 74, AutoSize = true, ForeColor = Color.DimGray };
+
+            var lblPrecio = new Label { Text = "Precio", Left = 20, Top = 110, AutoSize = true };
+            numPrecio = new NumericUpDown
+            {
+                Left = 20,
+                Top = 134,
+                Width = 120,
+                DecimalPlaces = 2,
+                Minimum = 0,
+                Maximum = 1000000,
+                Increment = 100
+            };
+
+            var lblCantidad = new Label { Text = "Cantidad", Left = 180, Top = 110, AutoSize = true };
+            numCantidad = new NumericUpDown
+            {
+                Left = 180,
+                Top = 134,
+                Width = 120,
+                Minimum = 1,
+                Maximum = 999
+            };
+
+            var btnOk = new Button { Text = "Agregar", Left = 220, Top = 172, Width = 80, DialogResult = DialogResult.OK };
+            var btnCancel = new Button { Text = "Cancelar", Left = 310, Top = 172, Width = 80, DialogResult = DialogResult.Cancel };
+            AcceptButton = btnOk;
+            CancelButton = btnCancel;
+
+            Controls.AddRange(new Control[]
+            {
+                lblProducto, cmbProducto, lblDetalle, lblPrecio, numPrecio, lblCantidad, numCantidad, btnOk, btnCancel
+            });
+
+            UpdateSelectedProduct();
+        }
+
+        private void UpdateSelectedProduct()
+        {
+            var product = GetSelectedProduct();
+            if (product != null)
+            {
+                lblDetalle.Text = string.Format(CultureInfo.CurrentCulture, "Código {0} • Stock actual: {1}", product.Code, product.Stock);
+                decimal price = Math.Clamp(product.Price, numPrecio.Minimum, numPrecio.Maximum);
+                numPrecio.Value = price;
+            }
+            else
+            {
+                lblDetalle.Text = string.Empty;
+            }
+        }
+
+        private Product? GetSelectedProduct()
+        {
+            if (cmbProducto.SelectedItem is Product selected)
+                return selected;
+
+            string text = (cmbProducto.Text ?? string.Empty).Trim();
+            if (string.IsNullOrEmpty(text))
+                return null;
+
+            return _products.FirstOrDefault(p =>
+                p.Code.Equals(text, StringComparison.OrdinalIgnoreCase)
+                || p.Name.Equals(text, StringComparison.OrdinalIgnoreCase)
+                || string.Equals(string.Format(CultureInfo.CurrentCulture, "{0} - {1}", p.Code, p.Name), text, StringComparison.OrdinalIgnoreCase));
+        }
+
+        protected override void OnFormClosing(FormClosingEventArgs e)
+        {
+            base.OnFormClosing(e);
+            if (DialogResult == DialogResult.OK)
+            {
+                var product = GetSelectedProduct();
+                if (product == null)
+                {
+                    MessageBox.Show("Selecciona un producto del inventario.", "Compras", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    e.Cancel = true;
+                    return;
+                }
+
+                Result = new PurchaseItem
+                {
+                    ProductId = product.Id,
+                    ProductCode = product.Code,
+                    Name = product.Name,
+                    UnitPrice = numPrecio.Value,
+                    Qty = (int)numCantidad.Value
+                };
+            }
+        }
+    }
     internal class RegistrarProveedorDialog : Form
     {
         private TextBox txtNombre, txtRuc, txtEmail, txtTelefono, txtDireccion;
