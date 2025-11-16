@@ -50,6 +50,9 @@ namespace MyMarket_ERP
             };
             split.Panel2.Controls.Add(content);
 
+            // Instala el widget de ayuda global sobre el área de contenido (fuera de la barra lateral).
+            HelpWidgetInstaller.Attach(host, split.Panel2);
+
             // Mover los controles originales directamente al panel de contenido
             foreach (var ctrl in existingControls)
             {

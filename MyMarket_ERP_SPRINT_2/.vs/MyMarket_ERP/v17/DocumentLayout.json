@@ -1,133 +1,141 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\",
+  "WorkspaceRootPath": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\historial_facturacion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:historial_facturacion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\helpsupportwidget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:helpsupportwidget.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\invoicepdfgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:invoicepdfgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\electronicinvoiceprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:electronicinvoiceprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\signatureqrgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:signatureqrgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\moderntheme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:moderntheme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\invoicedocumentgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:invoicedocumentgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\roles.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:roles.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\sidebarcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:sidebarcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\sidebarbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:sidebarbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\sidebarinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:sidebarinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\iconglyphs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:iconglyphs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\appsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\appsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:appsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\helpwidgetinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:helpwidgetinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\electronicinvoiceprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:electronicinvoiceprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\contabilidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\historial_facturacion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:historial_facturacion.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\invoicepdfgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:invoicepdfgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\signatureqrgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:signatureqrgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\moderntheme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:moderntheme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\invoicedocumentgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:invoicedocumentgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\roles.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:roles.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:login.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\sidebarcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:sidebarcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\sidebarbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:sidebarbutton.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\sidebarinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:sidebarinstaller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\iconglyphs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:iconglyphs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\contabilidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:contabilidad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\contabilidad.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\contabilidad.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:contabilidad.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\clientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\clientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:clientes.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\central.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\central.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:central.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\central.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\central.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:central.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\inventario.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\inventario.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:inventario.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:clientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\empleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\empleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:empleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\empleados.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\empleados.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:empleados.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\historial_facturacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\historial_facturacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:historial_facturacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\inventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\inventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:inventario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\poscompras.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\poscompras.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:poscompras.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\moderncard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\moderncard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:moderncard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\poscompras.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|c:\\users\\sebas\\downloads\\wewfrethytuy\\erp-mercado-minorista-main\\mymarket_erp_sprint_2\\poscompras.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CC18882A-776D-D843-74C1-D0FB3E453BA5}|MyMarket_ERP.csproj|solutionrelative:poscompras.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -138,99 +146,34 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Database.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Database.cs",
-              "RelativeDocumentMoniker": "Database.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Database.cs",
-              "RelativeToolTip": "Database.cs",
-              "ViewState": "AgIAAI0AAAAAAAAAAAAAAGICAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "HelpSupportWidget.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\HelpSupportWidget.cs",
+              "RelativeDocumentMoniker": "HelpSupportWidget.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\HelpSupportWidget.cs",
+              "RelativeToolTip": "HelpSupportWidget.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T19:49:26.952Z",
-              "IsPinned": true
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "SidebarControl.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\SidebarControl.cs",
-              "RelativeDocumentMoniker": "SidebarControl.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\SidebarControl.cs",
-              "RelativeToolTip": "SidebarControl.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAcwBAAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T23:57:40.038Z",
-              "IsPinned": true
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "SidebarInstaller.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\SidebarInstaller.cs",
-              "RelativeDocumentMoniker": "SidebarInstaller.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\SidebarInstaller.cs",
-              "RelativeToolTip": "SidebarInstaller.cs",
-              "ViewState": "AgIAAFsAAAAAAAAAAAAYwH0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T23:57:36.98Z",
-              "IsPinned": true
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "SidebarButton.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\SidebarButton.cs",
-              "RelativeDocumentMoniker": "SidebarButton.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\SidebarButton.cs",
-              "RelativeToolTip": "SidebarButton.cs",
-              "ViewState": "AgIAAEsAAAAAAAAAAAAIwFwAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T23:57:43.813Z",
-              "IsPinned": true
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "AppSession.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\AppSession.cs",
-              "RelativeDocumentMoniker": "AppSession.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\AppSession.cs",
-              "RelativeToolTip": "AppSession.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABBAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T00:25:56.051Z",
-              "IsPinned": true
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "NavigationService.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\NavigationService.cs",
-              "RelativeDocumentMoniker": "NavigationService.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\NavigationService.cs",
-              "RelativeToolTip": "NavigationService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T16:08:30.594Z",
-              "IsPinned": true
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "InvoicePdfGenerator.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\InvoicePdfGenerator.cs",
-              "RelativeDocumentMoniker": "InvoicePdfGenerator.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\InvoicePdfGenerator.cs",
-              "RelativeToolTip": "InvoicePdfGenerator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-02T03:07:20.244Z",
+              "WhenOpened": "2025-11-16T19:49:13.193Z",
               "IsPinned": true,
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HelpWidgetInstaller.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\HelpWidgetInstaller.cs",
+              "RelativeDocumentMoniker": "HelpWidgetInstaller.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\HelpWidgetInstaller.cs",
+              "RelativeToolTip": "HelpWidgetInstaller.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwDQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:49:28.065Z",
+              "IsPinned": true
             },
             {
               "$type": "Bookmark",
@@ -238,24 +181,83 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 15,
+              "Title": "SidebarInstaller.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\SidebarInstaller.cs",
+              "RelativeDocumentMoniker": "SidebarInstaller.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\SidebarInstaller.cs",
+              "RelativeToolTip": "SidebarInstaller.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAYwH0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T23:57:36.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SidebarButton.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\SidebarButton.cs",
+              "RelativeDocumentMoniker": "SidebarButton.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\SidebarButton.cs",
+              "RelativeToolTip": "SidebarButton.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAIwFwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T23:57:43.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppSession.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\AppSession.cs",
+              "RelativeDocumentMoniker": "AppSession.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\AppSession.cs",
+              "RelativeToolTip": "AppSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T00:25:56.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NavigationService.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\NavigationService.cs",
+              "RelativeDocumentMoniker": "NavigationService.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\NavigationService.cs",
+              "RelativeToolTip": "NavigationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T16:08:30.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InvoicePdfGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\InvoicePdfGenerator.cs",
+              "RelativeDocumentMoniker": "InvoicePdfGenerator.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\InvoicePdfGenerator.cs",
+              "RelativeToolTip": "InvoicePdfGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T03:07:20.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Historial_facturacion.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Historial_facturacion.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Historial_facturacion.Designer.cs",
               "RelativeDocumentMoniker": "Historial_facturacion.Designer.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Historial_facturacion.Designer.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Historial_facturacion.Designer.cs",
               "RelativeToolTip": "Historial_facturacion.Designer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-09T06:02:58.228Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-09T06:02:58.228Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "ElectronicInvoiceProcessor.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\ElectronicInvoiceProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\ElectronicInvoiceProcessor.cs",
               "RelativeDocumentMoniker": "ElectronicInvoiceProcessor.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\ElectronicInvoiceProcessor.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\ElectronicInvoiceProcessor.cs",
               "RelativeToolTip": "ElectronicInvoiceProcessor.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -263,11 +265,35 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 13,
+              "Title": "SidebarControl.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\SidebarControl.cs",
+              "RelativeDocumentMoniker": "SidebarControl.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\SidebarControl.cs",
+              "RelativeToolTip": "SidebarControl.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAcwBAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T23:57:40.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Database.cs",
+              "RelativeDocumentMoniker": "Database.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Database.cs",
+              "RelativeToolTip": "Database.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAGICAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:49:26.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "SignatureQrGenerator.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\SignatureQrGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\SignatureQrGenerator.cs",
               "RelativeDocumentMoniker": "SignatureQrGenerator.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\SignatureQrGenerator.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\SignatureQrGenerator.cs",
               "RelativeToolTip": "SignatureQrGenerator.cs",
               "ViewState": "AgIAAC0AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -275,11 +301,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "ModernTheme.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\ModernTheme.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\ModernTheme.cs",
               "RelativeDocumentMoniker": "ModernTheme.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\ModernTheme.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\ModernTheme.cs",
               "RelativeToolTip": "ModernTheme.cs",
               "ViewState": "AgIAAIMAAAAAAAAAAABRwIYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -287,11 +313,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "InvoiceDocumentGenerator.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\InvoiceDocumentGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\InvoiceDocumentGenerator.cs",
               "RelativeDocumentMoniker": "InvoiceDocumentGenerator.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\InvoiceDocumentGenerator.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\InvoiceDocumentGenerator.cs",
               "RelativeToolTip": "InvoiceDocumentGenerator.cs",
               "ViewState": "AgIAAMwAAAAAAAAAAAAnwN4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -299,11 +325,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "Roles.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Roles.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Roles.Designer.cs",
               "RelativeDocumentMoniker": "Roles.Designer.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Roles.Designer.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Roles.Designer.cs",
               "RelativeToolTip": "Roles.Designer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAPwBAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -311,11 +337,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 12,
               "Title": "Login.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Login.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Login.Designer.cs",
               "RelativeDocumentMoniker": "Login.Designer.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Login.Designer.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Login.Designer.cs",
               "RelativeToolTip": "Login.Designer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -323,11 +349,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 19,
               "Title": "Clientes.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Clientes.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Clientes.Designer.cs",
               "RelativeDocumentMoniker": "Clientes.Designer.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Clientes.Designer.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Clientes.Designer.cs",
               "RelativeToolTip": "Clientes.Designer.cs",
               "ViewState": "AgIAAPwAAAAAAAAAAAAqwB8BAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -335,11 +361,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 18,
               "Title": "Contabilidad.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Contabilidad.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Contabilidad.Designer.cs",
               "RelativeDocumentMoniker": "Contabilidad.Designer.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Contabilidad.Designer.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Contabilidad.Designer.cs",
               "RelativeToolTip": "Contabilidad.Designer.cs",
               "ViewState": "AgIAAFwAAAAAAAAAAAAAAHQAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -347,11 +373,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 16,
               "Title": "IconGlyphs.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\IconGlyphs.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\IconGlyphs.cs",
               "RelativeDocumentMoniker": "IconGlyphs.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\IconGlyphs.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\IconGlyphs.cs",
               "RelativeToolTip": "IconGlyphs.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -359,11 +385,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 17,
               "Title": "Contabilidad.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Contabilidad.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Contabilidad.cs",
               "RelativeDocumentMoniker": "Contabilidad.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Contabilidad.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Contabilidad.cs",
               "RelativeToolTip": "Contabilidad.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -371,11 +397,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 20,
               "Title": "Central.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Central.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Central.cs",
               "RelativeDocumentMoniker": "Central.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Central.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Central.cs",
               "RelativeToolTip": "Central.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -383,11 +409,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 26,
               "Title": "Empleados.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Empleados.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Empleados.Designer.cs",
               "RelativeDocumentMoniker": "Empleados.Designer.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Empleados.Designer.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Empleados.Designer.cs",
               "RelativeToolTip": "Empleados.Designer.cs",
               "ViewState": "AgIAAFUBAAAAAAAAAAAuwGcBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -395,11 +421,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 21,
               "Title": "Central.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Central.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Central.Designer.cs",
               "RelativeDocumentMoniker": "Central.Designer.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Central.Designer.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Central.Designer.cs",
               "RelativeToolTip": "Central.Designer.cs",
               "ViewState": "AgIAAO8AAAAAAAAAAAAAwPEAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -407,11 +433,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 24,
               "Title": "Clientes.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Clientes.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Clientes.cs",
               "RelativeDocumentMoniker": "Clientes.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Clientes.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Clientes.cs",
               "RelativeToolTip": "Clientes.cs",
               "ViewState": "AgIAADECAAAAAAAAAAAuwDIBAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -419,11 +445,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 25,
               "Title": "Empleados.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Empleados.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Empleados.cs",
               "RelativeDocumentMoniker": "Empleados.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Empleados.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Empleados.cs",
               "RelativeToolTip": "Empleados.cs",
               "ViewState": "AgIAALkCAAAAAAAAAAA8wNwCAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -431,11 +457,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 27,
               "Title": "Historial_facturacion.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Historial_facturacion.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Historial_facturacion.cs",
               "RelativeDocumentMoniker": "Historial_facturacion.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Historial_facturacion.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Historial_facturacion.cs",
               "RelativeToolTip": "Historial_facturacion.cs",
               "ViewState": "AgIAAEQCAAAAAAAAAMBcwEgCAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -443,11 +469,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 23,
               "Title": "Inventario.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Inventario.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Inventario.Designer.cs",
               "RelativeDocumentMoniker": "Inventario.Designer.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Inventario.Designer.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Inventario.Designer.cs",
               "RelativeToolTip": "Inventario.Designer.cs",
               "ViewState": "AgIAADcCAAAAAAAAAEBVwDsCAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -455,9 +481,9 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 29,
               "Title": "Login.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Login.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Login.cs",
               "RelativeDocumentMoniker": "Login.cs",
               "ToolTip": "C:\\Users\\sebas\\Downloads\\r-codex-fix-winforms-close-confirmation-behavior\\r-codex-fix-winforms-close-confirmation-behavior\\MyMarket_ERP_sidebar\\Login.cs [Dise\u00F1o]",
               "RelativeToolTip": "..\\..\\..\\r-codex-fix-winforms-close-confirmation-behavior\\r-codex-fix-winforms-close-confirmation-behavior\\MyMarket_ERP_sidebar\\Login.cs [Dise\u00F1o]",
@@ -466,11 +492,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 30,
               "Title": "Inventario.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Inventario.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Inventario.cs",
               "RelativeDocumentMoniker": "Inventario.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Inventario.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Inventario.cs",
               "RelativeToolTip": "Inventario.cs",
               "ViewState": "AgIAAEMFAAAAAAAAAEBVwAIDAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -478,11 +504,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 33,
               "Title": "POSCompras.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\POSCompras.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\POSCompras.Designer.cs",
               "RelativeDocumentMoniker": "POSCompras.Designer.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\POSCompras.Designer.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\POSCompras.Designer.cs",
               "RelativeToolTip": "POSCompras.Designer.cs",
               "ViewState": "AgIAADsBAAAAAAAAAAAAAFMBAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -490,11 +516,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 22,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Program.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Program.cs",
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAxwDMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -502,11 +528,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 28,
               "Title": "Login.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Login.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Login.cs",
               "RelativeDocumentMoniker": "Login.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Login.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\Login.cs",
               "RelativeToolTip": "Login.cs",
               "ViewState": "AgIAADgAAAAAAAAAAAASwEMAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -514,11 +540,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 32,
               "Title": "ModernCard.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\ModernCard.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\ModernCard.cs",
               "RelativeDocumentMoniker": "ModernCard.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\ModernCard.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\ModernCard.cs",
               "RelativeToolTip": "ModernCard.cs",
               "ViewState": "AgIAAEIAAAAAAAAAAAAmwFcAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -526,11 +552,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 31,
               "Title": "POSCompras.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\POSCompras.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\POSCompras.cs",
               "RelativeDocumentMoniker": "POSCompras.cs",
-              "ToolTip": "C:\\Users\\sebas\\Downloads\\erp-mercado-minorista-main\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\POSCompras.cs",
+              "ToolTip": "C:\\Users\\sebas\\Downloads\\wewfrethytuy\\erp-mercado-minorista-main\\MyMarket_ERP_SPRINT_2\\POSCompras.cs",
               "RelativeToolTip": "POSCompras.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
